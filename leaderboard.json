@@ -10300,6 +10300,18 @@
       "helpCount": 1,
       "closedAt": "2026-11-28T16:26:19.461Z",
       "bookingDate": "2026-11-28"
+    },
+    {
+      "gameId": "402ad22aecb7c48b721803aa75aef9b8",
+      "roomId": "sabrina",
+      "roomName": "Sabrina",
+      "teamName": "Roma🇯🇴",
+      "slotResult": "WINNER",
+      "totalScore": 92,
+      "escapeTime": 54,
+      "helpCount": 2,
+      "closedAt": "2026-11-28T19:18:34.904Z",
+      "bookingDate": "2026-11-28"
     }
   ],
   "marionettes": [
