@@ -5044,6 +5044,18 @@
       "helpCount": 3,
       "closedAt": "2026-11-28T17:14:16.271Z",
       "bookingDate": "2026-11-28"
+    },
+    {
+      "gameId": "5d741a00afdb903c2112cffd2d6a375c",
+      "roomId": "rose",
+      "roomName": "Rose",
+      "teamName": "Elmasakn",
+      "slotResult": "LOSER",
+      "totalScore": 39,
+      "escapeTime": 60,
+      "helpCount": 3,
+      "closedAt": "2026-11-28T18:22:41.480Z",
+      "bookingDate": "2026-11-28"
     }
   ],
   "sabrina": [
