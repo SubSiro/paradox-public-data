@@ -15172,6 +15172,18 @@
       "helpCount": 0,
       "closedAt": "2026-11-28T15:36:53.366Z",
       "bookingDate": "2026-11-28"
+    },
+    {
+      "gameId": "94c0552150c9b8c173272169162e0912",
+      "roomId": "marionettes",
+      "roomName": "Marionettes",
+      "teamName": "Marian",
+      "slotResult": "LOSER",
+      "totalScore": 74,
+      "escapeTime": 59,
+      "helpCount": 3,
+      "closedAt": "2026-11-28T18:05:05.518Z",
+      "bookingDate": "2026-11-28"
     }
   ],
   "alcatraz": [
