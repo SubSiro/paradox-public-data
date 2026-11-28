@@ -20223,6 +20223,18 @@
       "helpCount": 4,
       "closedAt": "2026-11-28T15:48:10.234Z",
       "bookingDate": "2026-11-28"
+    },
+    {
+      "gameId": "9843fbb88fac6af4c6a67b9b9e617315",
+      "roomId": "alcatraz",
+      "roomName": "Alcatraz",
+      "teamName": "El wanch",
+      "slotResult": "WINNER",
+      "totalScore": 100,
+      "escapeTime": 39,
+      "helpCount": 1,
+      "closedAt": "2026-11-28T18:46:03.233Z",
+      "bookingDate": "2026-11-28"
     }
   ]
 }
